@@ -1,1 +1,7 @@
 
+
+streamlit
+torch
+numpy
+opencv-python-headless
+Pillow
